@@ -1,0 +1,587 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Cinematic wedding, portrait, commercial, and event photography by Murari Studios." />
+  <title>Murari Studios | Cinematic Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./cinematic-redesign.css" />
+</head>
+<body>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-mark">M</div>
+</div>
+
+<div id="wrapper" class="cinematic-site">
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+
+    <a class="brand" href="#hero" aria-label="Murari Studios home">
+
+      <span class="brand-mark" aria-hidden="true">M</span>
+
+      <span class="brand-name">
+        Murari Studios
+        <small>Weddings • Portraits • Commercial • Events</small>
+      </span>
+
+    </a>
+
+    <button class="nav-toggle"
+            id="navToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="siteNav"
+            aria-label="Toggle navigation">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+
+      <ul>
+
+        <li><a href="#hero" data-nav>Home</a></li>
+
+        <li class="has-dropdown">
+
+          <a href="#collections" data-nav>Collections</a>
+
+          <ul class="dropdown">
+            <li><a href="#work" data-filter="all">All Frames</a></li>
+            <li><a href="#work" data-filter="weddings">Weddings</a></li>
+            <li><a href="#work" data-filter="portraits">Portraits</a></li>
+            <li><a href="#work" data-filter="commercial">Commercial</a></li>
+            <li><a href="#work" data-filter="events">Events</a></li>
+          </ul>
+
+        </li>
+
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#testimonials" data-nav>Testimonials</a></li>
+
+        <li>
+          <a class="nav-cta" href="#booking">Book Shoot</a>
+        </li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+
+      <div class="hero-bg"
+           style="--hero-img: url('./01.jpg');">
+      </div>
+
+      <div class="hero-content reveal">
+
+        <p class="eyebrow">
+          Cinematic • Dramatic • Timeless
+        </p>
+
+        <h1 id="hero-title">
+          Frames that linger <em>after</em> the night ends.
+        </h1>
+
+        <p class="hero-subtitle">
+          Weddings • Portraits • Commercial • Events
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="btn btn-primary" href="#booking">
+            Book a Photoshoot
+          </a>
+
+          <a class="btn btn-ghost" href="#work">
+            Explore Gallery
+          </a>
+
+          <a class="btn btn-whatsapp"
+             href="https://wa.me/919535215702?text=Hi%20Murari%20Studios%2C%20I%27d%20like%20to%20enquire%20about%20a%20shoot."
+             target="_blank"
+             rel="noopener noreferrer">
+
+            WhatsApp Enquiry
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- FEATURED COLLECTIONS -->
+    <section class="section reveal"
+             id="collections"
+             aria-labelledby="collections-title">
+
+      <div class="section-head">
+
+        <p class="eyebrow">Curated Series</p>
+
+        <h2 id="collections-title">
+          Featured Collections
+        </h2>
+
+      </div>
+
+      <div class="collection-grid">
+
+        <article class="collection-card">
+
+          <h3>Weddings</h3>
+
+          <p>
+            Candid rituals, editorial portraits, and atmospheric
+            multi-day coverage.
+          </p>
+
+          <a href="#work" data-filter="weddings">
+            View weddings →
+          </a>
+
+        </article>
+
+
+        <article class="collection-card">
+
+          <h3>Portraits</h3>
+
+          <p>
+            Moody studio and natural-light portraits crafted
+            with depth and poise.
+          </p>
+
+          <a href="#work" data-filter="portraits">
+            View portraits →
+          </a>
+
+        </article>
+
+
+        <article class="collection-card">
+
+          <h3>Commercial</h3>
+
+          <p>
+            Brand campaigns, products, and architectural
+            visuals built to stand out.
+          </p>
+
+          <a href="#work" data-filter="commercial">
+            View commercial →
+          </a>
+
+        </article>
+
+
+        <article class="collection-card">
+
+          <h3>Events</h3>
+
+          <p>
+            Launches, concerts, and private celebrations
+            captured without disruption.
+          </p>
+
+          <a href="#work" data-filter="events">
+            View events →
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- PHOTOGRAPHY GALLERY -->
+    <section class="section"
+             id="work"
+             aria-labelledby="gallery-title">
+
+      <div class="section-head gallery-toolbar">
+
+        <div>
+
+          <p class="eyebrow">Portfolio</p>
+
+          <h2 id="gallery-title">
+            Selected Frames
+          </h2>
+
+        </div>
+
+
+        <!-- GALLERY FILTERS -->
+        <div class="filter-bar"
+             role="group"
+             aria-label="Filter photographs by category">
+
+          <button class="filter-btn is-active"
+                  type="button"
+                  data-filter="all">
+            All
+          </button>
+
+          <button class="filter-btn"
+                  type="button"
+                  data-filter="weddings">
+            Weddings
+          </button>
+
+          <button class="filter-btn"
+                  type="button"
+                  data-filter="portraits">
+            Portraits
+          </button>
+
+          <button class="filter-btn"
+                  type="button"
+                  data-filter="commercial">
+            Commercial
+          </button>
+
+          <button class="filter-btn"
+                  type="button"
+                  data-filter="events">
+            Events
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- MASONRY GALLERY -->
+      <div id="main" class="masonry-gallery">
+
+        <article class="thumb reveal" data-category="events">
+
+          <a href="./01.jpg"
+             class="image gallery-trigger"
+             data-full="./01.jpg"
+             data-caption="Murari Studios — Selected Frame"
+             aria-label="Preview selected photograph">
+
+            <img
+              src="./01.jpg"
+              alt="Selected photograph by Murari Studios"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <span class="thumb-overlay">
+              <span>Preview</span>
+            </span>
+
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="section split-section reveal"
+             id="about"
+             aria-labelledby="about-title">
+
+      <div>
+
+        <p class="eyebrow">Behind the Lens</p>
+
+        <h2 id="about-title">
+          Murari Studios
+        </h2>
+
+      </div>
+
+      <div class="about-copy">
+
+        <p>
+          Cinematic, story-driven photography for weddings, portraits, commercial campaigns, and live events.
+        </p>
+
+        <a class="btn btn-ghost" href="#booking">
+          Check Availability
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="section reveal"
+             id="testimonials"
+             aria-labelledby="testimonials-title">
+
+      <div class="section-head">
+
+        <p class="eyebrow">Client Notes</p>
+
+        <h2 id="testimonials-title">
+          Words From Clients
+        </h2>
+
+      </div>
+
+      <div class="testimonials-grid">
+
+        <blockquote class="quote-card">
+
+          <p>
+            “Our wedding album looks like cinema stills—every
+            emotion and shadow feels intentional.”
+          </p>
+
+          <footer>
+            — Ananya &amp; Karthik, Wedding Clients
+          </footer>
+
+        </blockquote>
+
+
+        <blockquote class="quote-card">
+
+          <p>
+            “Sharp art direction and effortless energy on set.
+            Our campaign visuals elevated the entire launch.”
+          </p>
+
+          <footer>
+            — Rohan S., Brand Director
+          </footer>
+
+        </blockquote>
+
+      </div>
+
+    </section>
+
+
+    <!-- BOOKING SECTION -->
+    <section class="section booking-section reveal"
+             id="booking"
+             aria-labelledby="booking-title">
+
+      <div class="booking-grid">
+
+        <div>
+
+          <p class="eyebrow">Reservations</p>
+
+          <h2 id="booking-title">
+            Book a Photoshoot
+          </h2>
+
+          <p>
+            Share your dates, city, and vision.
+            Limited commissions are accepted each month.
+          </p>
+
+
+          <!-- SOCIAL LINKS -->
+          <ul class="icons">
+
+            <li>
+              <a href="https://www.instagram.com/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Instagram
+              </a>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <!-- BOOKING FORM -->
+        <form class="booking-form"
+              id="bookingForm">
+
+          <label for="clientName">
+            Your Name
+          </label>
+
+          <input
+            id="clientName"
+            name="name"
+            type="text"
+            placeholder="Enter your name"
+            required
+            autocomplete="name"
+          />
+
+
+          <label for="clientEmail">
+            Email Address
+          </label>
+
+          <input
+            id="clientEmail"
+            name="email"
+            type="email"
+            placeholder="Enter your email"
+            required
+            autocomplete="email"
+          />
+
+
+          <label for="shootType">
+            Session Type
+          </label>
+
+          <select id="shootType" name="shootType" required>
+
+            <option value="Weddings">Weddings</option>
+            <option value="Portraits">Portraits</option>
+            <option value="Commercial">Commercial</option>
+            <option value="Events">Events</option>
+
+          </select>
+
+
+          <label for="clientMessage">
+            Project Notes
+          </label>
+
+          <textarea
+            id="clientMessage"
+            name="message"
+            rows="4"
+            placeholder="Tell us about your photography requirements..."
+            required>
+          </textarea>
+
+
+          <div class="form-actions">
+
+            <button class="btn btn-primary" type="submit">
+              Send Enquiry
+            </button>
+
+            <button class="btn btn-whatsapp"
+                    type="button"
+                    id="sendWhatsApp">
+              Send via WhatsApp
+            </button>
+
+          </div>
+
+
+          <p class="form-status"
+             id="formStatus"
+             role="status"
+             aria-live="polite">
+          </p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <p>
+      &copy; Murari Studios.
+      Crafted with dramatic precision.
+    </p>
+
+  </footer>
+
+
+  <!-- FULLSCREEN IMAGE PREVIEW -->
+  <div class="lightbox"
+       id="lightbox"
+       role="dialog"
+       aria-modal="true"
+       aria-label="Image slideshow preview"
+       hidden>
+
+    <button class="lb-close"
+            id="lbClose"
+            type="button"
+            aria-label="Close preview">
+      ✕
+    </button>
+
+
+    <button class="lb-prev"
+            id="lbPrev"
+            type="button"
+            aria-label="Previous image">
+      ‹
+    </button>
+
+
+    <figure class="lb-stage">
+
+      <img id="lbImg" src="" alt="" />
+
+      <figcaption id="lbCaption"></figcaption>
+
+    </figure>
+
+
+    <button class="lb-next"
+            id="lbNext"
+            type="button"
+            aria-label="Next image">
+      ›
+    </button>
+
+
+    <button class="lb-play"
+            id="lbPlay"
+            type="button">
+      Play Slideshow
+    </button>
+
+  </div>
+
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a class="floating-contact"
+     href="https://wa.me/919535215702?text=Hi%20Murari%20Studios%2C%20I%27d%20like%20to%20enquire%20about%20a%20shoot."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="WhatsApp Murari Studios">
+
+    WhatsApp
+
+  </a>
+
+</div>
+
+<script src="./cinematic-redesign.js" defer></script>
+</body>
+</html>

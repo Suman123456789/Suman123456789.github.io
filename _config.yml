@@ -1,0 +1,25 @@
+# Base configs
+baseurl: ""
+image_fulls_loc: "/images/fulls"
+image_thumbs_loc: "/images/thumbs"
+
+# UI configs
+title: "Murari Studios"
+subtitle: "Weddings • Portraits • Commercial • Events"
+author: "Murari Studios"
+header:
+  title: "Murari Studios"
+  subtitle: "Weddings • Portraits • Commercial • Events"
+footer:
+  name: "Murari Studios"
+  bio: "Cinematic, story-driven photography for weddings, portraits, commercial campaigns, and live events."
+
+whatsapp_number: "919535215702"
+hero_image: "/images/fulls/hero.jpg"
+
+social_urls:
+  instagram: "https://www.instagram.com/"
+  linkedin: "https://in.linkedin.com/"
+  github: "https://www.github.com/"
+
+exif: '[{"tag": "Model", "icon": "fa fa-camera-retro"}, {"tag": "FNumber", "icon": "far fa-dot-circle"}, {"tag": "ExposureTime", "icon": "far fa-clock"}, {"tag": "ISOSpeedRatings", "icon": "fa fa-info-circle"}]'
